@@ -1,3 +1,5 @@
-Welcome to the Andonium wiki!
+# Welcome to the Andonium wiki!
 
-# Go to Getting Started To Start!
+# Wiki Still In Progress
+
+## Go to Getting Started To Start!
