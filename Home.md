@@ -1,3 +1,3 @@
 Welcome to the Andonium wiki!
 
-# Goto Getting Started To Start!
+# Go to Getting Started To Start!
